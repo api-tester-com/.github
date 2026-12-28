@@ -40,6 +40,10 @@
 
 **[API Tester UI Review](https://api-tester.com/mcp/)** is a hosted MCP server that gives Claude Code, Cursor, claude.ai and other MCP clients a real headless browser: 18 tools to screenshot, audit (accessibility, performance, SEO, security), inspect and diagnose any public web page. Free plan with 100 sessions a month; paid plans from $2 a month. Setup: [mcp-ui-review](https://github.com/api-tester-com/mcp-ui-review) · [docs](https://api-tester.com/mcp/docs.html).
 
+<!-- listed-on:start -->
+Listed on: [Glama](https://glama.ai/mcp/connectors/com.api-tester/ui-review) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.api-tester) · [TensorBlock MCP index](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/browser-automation--web-scraping.md)
+<!-- listed-on:end -->
+
 ## Find us
 
 [Website](https://api-tester.com) · [About](https://api-tester.com/about/) · [LinkedIn](https://www.linkedin.com/company/api-tester-mcp) · [Facebook](https://www.facebook.com/apitestermcp/) · [Contact](https://api-tester.com/contact/)
