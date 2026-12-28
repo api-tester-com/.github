@@ -15,9 +15,9 @@
 ## Recently updated tools
 
 <!-- recent-tools:start -->
-- [Webhook Signature Verifier](https://api-tester.com/tools/webhook-signature-verifier/)
-- [HTML Formatter](https://api-tester.com/tools/html-formatter/)
-- [DNS Lookup](https://api-tester.com/tools/dns-lookup/)
+- [User Agent Parser](https://api-tester.com/tools/user-agent-parser/)
+- [ULID Generator](https://api-tester.com/tools/ulid-generator/)
+- [Swagger Editor for OpenAPI](https://api-tester.com/tools/swagger-editor/)
 <!-- recent-tools:end -->
 
 ## Recently updated guides
@@ -25,7 +25,7 @@
 <!-- recent-guides:start -->
 - [What is a REST API?](https://api-tester.com/learn/what-is-a-rest-api/)
 - [REST vs GraphQL](https://api-tester.com/learn/rest-vs-graphql/)
-- [CORS](https://api-tester.com/learn/cors/)
+- [REST API testing](https://api-tester.com/learn/rest-api-testing/)
 <!-- recent-guides:end -->
 
 ## Latest blog posts
