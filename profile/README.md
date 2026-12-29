@@ -23,9 +23,9 @@
 ## Recently updated guides
 
 <!-- recent-guides:start -->
+- [Bearer token](https://api-tester.com/learn/bearer-token/)
 - [What is a REST API?](https://api-tester.com/learn/what-is-a-rest-api/)
 - [REST vs GraphQL](https://api-tester.com/learn/rest-vs-graphql/)
-- [REST API testing](https://api-tester.com/learn/rest-api-testing/)
 <!-- recent-guides:end -->
 
 ## Latest blog posts
