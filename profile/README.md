@@ -7,7 +7,7 @@
 <!-- site-stats:start -->
 - **18** [API testers](https://api-tester.com/api-testers/) (OpenAI, Anthropic, Gemini, Stripe, REST, GraphQL, webhooks and more)
 - **36** [developer tools](https://api-tester.com/tools/) (JWT decoder, JSON formatter, curl converter, regex tester and more)
-- **32** [HTTP status code pages](https://api-tester.com/http-status-codes/)
+- **40** [HTTP status code pages](https://api-tester.com/http-status-codes/)
 - **49** [curl examples](https://api-tester.com/curl/) and **30** [webhook examples](https://api-tester.com/webhooks/)
 - **20** [API guides](https://api-tester.com/learn/) and **5** [blog articles](https://api-tester.com/blog/)
 <!-- site-stats:end -->
@@ -15,9 +15,9 @@
 ## Recently updated tools
 
 <!-- recent-tools:start -->
+- [HTML Encoder and Entity Decoder](https://api-tester.com/tools/html-encoder/)
 - [User Agent Parser](https://api-tester.com/tools/user-agent-parser/)
 - [ULID Generator](https://api-tester.com/tools/ulid-generator/)
-- [Swagger Editor for OpenAPI](https://api-tester.com/tools/swagger-editor/)
 <!-- recent-tools:end -->
 
 ## Recently updated guides
