@@ -6,7 +6,7 @@
 
 <!-- site-stats:start -->
 - **18** [API testers](https://api-tester.com/api-testers/) (OpenAI, Anthropic, Gemini, Stripe, REST, GraphQL, webhooks and more)
-- **36** [developer tools](https://api-tester.com/tools/) (JWT decoder, JSON formatter, curl converter, regex tester and more)
+- **37** [developer tools](https://api-tester.com/tools/) (JWT decoder, JSON formatter, curl converter, regex tester and more)
 - **40** [HTTP status code pages](https://api-tester.com/http-status-codes/)
 - **49** [curl examples](https://api-tester.com/curl/) and **30** [webhook examples](https://api-tester.com/webhooks/)
 - **20** [API guides](https://api-tester.com/learn/) and **5** [blog articles](https://api-tester.com/blog/)
@@ -15,25 +15,25 @@
 ## Recently updated tools
 
 <!-- recent-tools:start -->
+- [XML Formatter and Validator](https://api-tester.com/tools/xml-formatter/)
+- [DNS Error Checker](https://api-tester.com/tools/dns-error-checker/)
 - [HTML Encoder and Entity Decoder](https://api-tester.com/tools/html-encoder/)
-- [User Agent Parser](https://api-tester.com/tools/user-agent-parser/)
-- [ULID Generator](https://api-tester.com/tools/ulid-generator/)
 <!-- recent-tools:end -->
 
 ## Recently updated guides
 
 <!-- recent-guides:start -->
-- [HTTP headers](https://api-tester.com/learn/http-headers/)
-- [Content-Type](https://api-tester.com/learn/content-type-header/)
-- [POST vs PUT](https://api-tester.com/learn/post-vs-put/)
+- [What Is an API?](https://api-tester.com/learn/what-is-an-api/)
+- [What is a REST API?](https://api-tester.com/learn/what-is-a-rest-api/)
+- [REST vs GraphQL](https://api-tester.com/learn/rest-vs-graphql/)
 <!-- recent-guides:end -->
 
 ## Latest blog posts
 
 <!-- latest-blog-posts:start -->
+- [DNS_PROBE_FINISHED_NXDOMAIN: Find the Real Cause and Fix It](https://api-tester.com/blog/debugging/dns-probe-finished-nxdomain/)
 - [Idempotency in APIs](https://api-tester.com/blog/http/idempotency/)
 - [401 Unauthorized With a Valid Token](https://api-tester.com/blog/authentication/401-unauthorized-valid-token/)
-- [Webhook Signature Verification Failed](https://api-tester.com/blog/webhooks/webhook-signature-verification-failed/)
 <!-- latest-blog-posts:end -->
 
 ## MCP server for AI coding assistants
